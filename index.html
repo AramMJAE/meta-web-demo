@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaTrans - AI 문서 번역 서비스</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-language"></i></span>
+                <span class="logo-text">MetaTrans</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">홈</a></li>
+                <li><a href="#features">기능</a></li>
+                <li><a href="#translator">번역하기</a></li>
+                <li><a href="#pricing">요금</a></li>
+                <li><a href="#contact">문의</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login">로그인</button>
+                <button class="btn-signup">회원가입</button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>AI 문서 번역의 새로운 기준</h1>
+            <p>PPT, Word, Excel, PDF 파일을 109개 언어로 빠르고 정확하게 번역하세요</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">109+</span>
+                    <span class="stat-label">지원 언어</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">195</span>
+                    <span class="stat-label">서비스 국가</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50%</span>
+                    <span class="stat-label">비용 절감</span>
+                </div>
+            </div>
+            <a href="#translator" class="btn-primary">
+                <i class="fas fa-rocket"></i> 지금 번역 시작하기
+            </a>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-docs">
+                <div class="doc doc-ppt"><i class="fas fa-file-powerpoint"></i></div>
+                <div class="doc doc-word"><i class="fas fa-file-word"></i></div>
+                <div class="doc doc-excel"><i class="fas fa-file-excel"></i></div>
+                <div class="doc doc-pdf"><i class="fas fa-file-pdf"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>왜 MetaTrans인가?</h2>
+            <p>AI 기술과 전문 번역가의 시너지로 최상의 결과물을 제공합니다</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>실시간 AI 번역</h3>
+                <p>최신 AI 기술로 문서를 실시간으로 번역합니다. 24시간 언제든지 이용 가능합니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>다양한 문서 지원</h3>
+                <p>PPT, Word, Excel, PDF, 이미지 등 다양한 형식의 문서를 번역할 수 있습니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>휴먼 감수</h3>
+                <p>AI 번역 결과물에 전문 번역가의 감수를 더해 높은 정확도를 보장합니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3>109개 언어 지원</h3>
+                <p>전 세계 195개국에서 사용되는 109개 언어로 번역이 가능합니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+                <h3>비용 절감</h3>
+                <p>기존 번역 서비스 대비 최대 50%까지 비용을 절감할 수 있습니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>보안 유지</h3>
+                <p>업로드된 모든 문서는 암호화되어 안전하게 처리됩니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Translator Section -->
+    <section id="translator" class="translator">
+        <div class="section-header">
+            <h2>문서 번역하기</h2>
+            <p>파일을 업로드하고 원하는 언어를 선택하세요</p>
+        </div>
+        <div class="translator-container">
+            <div class="translator-box">
+                <!-- Language Selection -->
+                <div class="language-selection">
+                    <div class="language-from">
+                        <label>원본 언어</label>
+                        <select id="sourceLang">
+                            <option value="auto">자동 감지</option>
+                            <option value="ko">한국어</option>
+                            <option value="en">영어</option>
+                            <option value="ja">일본어</option>
+                            <option value="zh">중국어 (간체)</option>
+                            <option value="zh-tw">중국어 (번체)</option>
+                            <option value="es">스페인어</option>
+                            <option value="fr">프랑스어</option>
+                            <option value="de">독일어</option>
+                            <option value="ru">러시아어</option>
+                            <option value="vi">베트남어</option>
+                        </select>
+                    </div>
+                    <button class="swap-btn" id="swapLang">
+                        <i class="fas fa-exchange-alt"></i>
+                    </button>
+                    <div class="language-to">
+                        <label>번역 언어</label>
+                        <select id="targetLang">
+                            <option value="en">영어</option>
+                            <option value="ko">한국어</option>
+                            <option value="ja">일본어</option>
+                            <option value="zh">중국어 (간체)</option>
+                            <option value="zh-tw">중국어 (번체)</option>
+                            <option value="es">스페인어</option>
+                            <option value="fr">프랑스어</option>
+                            <option value="de">독일어</option>
+                            <option value="ru">러시아어</option>
+                            <option value="vi">베트남어</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Upload Area -->
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>파일을 드래그하거나 클릭하여 업로드</h3>
+                        <p>지원 형식: PPT, PPTX, DOC, DOCX, XLS, XLSX, PDF, JPG, PNG</p>
+                        <p class="file-size">최대 파일 크기: 50MB</p>
+                    </div>
+                    <input type="file" id="fileInput" accept=".ppt,.pptx,.doc,.docx,.xls,.xlsx,.pdf,.jpg,.jpeg,.png" hidden>
+                </div>
+
+                <!-- File Preview -->
+                <div class="file-preview" id="filePreview" style="display: none;">
+                    <div class="file-info">
+                        <i class="fas fa-file" id="fileIcon"></i>
+                        <div class="file-details">
+                            <span class="file-name" id="fileName">document.pdf</span>
+                            <span class="file-size-info" id="fileSize">2.4 MB</span>
+                        </div>
+                        <button class="remove-file" id="removeFile">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Translation Options -->
+                <div class="translation-options">
+                    <label class="option-checkbox">
+                        <input type="checkbox" id="humanReview">
+                        <span class="checkmark"></span>
+                        <span class="option-text">휴먼 감수 추가 (정확도 향상)</span>
+                    </label>
+                    <label class="option-checkbox">
+                        <input type="checkbox" id="preserveFormat" checked>
+                        <span class="checkmark"></span>
+                        <span class="option-text">원본 레이아웃 유지</span>
+                    </label>
+                </div>
+
+                <!-- Translate Button -->
+                <button class="btn-translate" id="translateBtn" disabled>
+                    <i class="fas fa-language"></i> 번역 시작
+                </button>
+
+                <!-- Progress -->
+                <div class="translation-progress" id="translationProgress" style="display: none;">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">번역 준비 중...</p>
+                </div>
+
+                <!-- Result -->
+                <div class="translation-result" id="translationResult" style="display: none;">
+                    <div class="result-success">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>번역 완료!</h3>
+                        <p>문서가 성공적으로 번역되었습니다.</p>
+                        <button class="btn-download" id="downloadBtn">
+                            <i class="fas fa-download"></i> 번역된 파일 다운로드
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Text Translator Section -->
+    <section class="text-translator">
+        <div class="section-header">
+            <h2>텍스트 번역</h2>
+            <p>간단한 텍스트를 바로 번역해보세요</p>
+        </div>
+        <div class="text-translator-container">
+            <div class="text-box source-box">
+                <div class="text-box-header">
+                    <select id="textSourceLang">
+                        <option value="ko">한국어</option>
+                        <option value="en">영어</option>
+                        <option value="ja">일본어</option>
+                        <option value="zh">중국어</option>
+                    </select>
+                    <button class="copy-btn" id="copySource" title="복사">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+                <textarea id="sourceText" placeholder="번역할 텍스트를 입력하세요..."></textarea>
+                <div class="text-box-footer">
+                    <span class="char-count"><span id="charCount">0</span> / 5000</span>
+                </div>
+            </div>
+            <div class="text-box target-box">
+                <div class="text-box-header">
+                    <select id="textTargetLang">
+                        <option value="en">영어</option>
+                        <option value="ko">한국어</option>
+                        <option value="ja">일본어</option>
+                        <option value="zh">중국어</option>
+                    </select>
+                    <button class="copy-btn" id="copyTarget" title="복사">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+                <textarea id="targetText" placeholder="번역 결과가 여기에 표시됩니다..." readonly></textarea>
+                <div class="text-box-footer">
+                    <button class="btn-translate-text" id="translateTextBtn">
+                        <i class="fas fa-language"></i> 번역
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <h2>요금 안내</h2>
+            <p>합리적인 가격으로 최고의 번역 서비스를 경험하세요</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Basic</h3>
+                    <div class="price">
+                        <span class="currency">&#8361;</span>
+                        <span class="amount">무료</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 월 5개 문서 번역</li>
+                    <li><i class="fas fa-check"></i> 최대 10페이지/문서</li>
+                    <li><i class="fas fa-check"></i> AI 자동 번역</li>
+                    <li><i class="fas fa-check"></i> 10개 언어 지원</li>
+                    <li class="disabled"><i class="fas fa-times"></i> 휴먼 감수</li>
+                    <li class="disabled"><i class="fas fa-times"></i> 우선 처리</li>
+                </ul>
+                <button class="btn-pricing">시작하기</button>
+            </div>
+            <div class="pricing-card featured">
+                <div class="featured-badge">인기</div>
+                <div class="pricing-header">
+                    <h3>Pro</h3>
+                    <div class="price">
+                        <span class="currency">&#8361;</span>
+                        <span class="amount">29,000</span>
+                        <span class="period">/월</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 월 50개 문서 번역</li>
+                    <li><i class="fas fa-check"></i> 최대 100페이지/문서</li>
+                    <li><i class="fas fa-check"></i> AI 자동 번역</li>
+                    <li><i class="fas fa-check"></i> 109개 언어 지원</li>
+                    <li><i class="fas fa-check"></i> 휴먼 감수 옵션</li>
+                    <li class="disabled"><i class="fas fa-times"></i> 우선 처리</li>
+                </ul>
+                <button class="btn-pricing featured-btn">시작하기</button>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Enterprise</h3>
+                    <div class="price">
+                        <span class="amount">문의</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 무제한 문서 번역</li>
+                    <li><i class="fas fa-check"></i> 무제한 페이지</li>
+                    <li><i class="fas fa-check"></i> AI 자동 번역</li>
+                    <li><i class="fas fa-check"></i> 109개 언어 지원</li>
+                    <li><i class="fas fa-check"></i> 휴먼 감수 포함</li>
+                    <li><i class="fas fa-check"></i> 우선 처리</li>
+                </ul>
+                <button class="btn-pricing">문의하기</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2>문의하기</h2>
+            <p>궁금한 점이 있으시면 언제든지 연락주세요</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>이메일</h4>
+                        <p>support@metatrans.ai</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>전화</h4>
+                        <p>02-1234-5678</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>운영시간</h4>
+                        <p>평일 09:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="이름" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="이메일" required>
+                </div>
+                <div class="form-group">
+                    <select id="inquiry">
+                        <option value="">문의 유형 선택</option>
+                        <option value="general">일반 문의</option>
+                        <option value="pricing">요금 문의</option>
+                        <option value="technical">기술 지원</option>
+                        <option value="partnership">파트너십</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="문의 내용을 입력하세요" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> 문의 보내기
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <span class="logo-icon"><i class="fas fa-language"></i></span>
+                    <span class="logo-text">MetaTrans</span>
+                </div>
+                <p>AI 기술로 언어의 장벽을 넘어 전 세계와 소통하세요.</p>
+            </div>
+            <div class="footer-section">
+                <h4>서비스</h4>
+                <ul>
+                    <li><a href="#">문서 번역</a></li>
+                    <li><a href="#">텍스트 번역</a></li>
+                    <li><a href="#">이미지 번역</a></li>
+                    <li><a href="#">휴먼 감수</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>회사</h4>
+                <ul>
+                    <li><a href="#">회사 소개</a></li>
+                    <li><a href="#">채용 정보</a></li>
+                    <li><a href="#">블로그</a></li>
+                    <li><a href="#">뉴스</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>지원</h4>
+                <ul>
+                    <li><a href="#">고객센터</a></li>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MetaTrans. All rights reserved. (Demo Version)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
